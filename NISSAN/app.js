@@ -3,7 +3,7 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 import cors from "cors";
 
-import { test } from "./backend/controllers/empleado.controllers.js";
+import { test } from "./backend/controllers/empleado.controllers";
 
 
 dotenv.config();

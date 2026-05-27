@@ -1,16 +1,16 @@
-import { TablaAlumnos } from "../models/alumnos.models.js";
+import { TablaAlumnos } from "../models/alumnos.models";
 
 TablaAlumnos.create({
 
     nombre: "Karla",
-    calificacion: 10,
+    caficacion: 10,
     Materia: "ingles",
 })
 
 TablaAlumnos.create({
 
     nombre: "Ricardo",
-    calificacion: 9,
+    calicacion: 9,
     Materia: "matematicas",
 })
 
@@ -18,12 +18,12 @@ TablaAlumnos.create({
 
     nombre: "Juan",
     calificacion: 8,
-    Materia: "español",
+    Mateia: "español",
 })
 
 TablaAlumnos.create({
 
-    nombre: "Renata",
+    nombe: "Renata",
     calificacion: 9,
     Materia: "biologia",
 })

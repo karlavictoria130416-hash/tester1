@@ -1,4 +1,4 @@
-import { Schema, model } from "mongoose";
+import { Schema, model } from "mongose";
 
 
 const EsquemaProductos = new Schema({
@@ -7,4 +7,4 @@ const EsquemaProductos = new Schema({
     precio: Number,
 })
 
-export const TablaProductos = new model("TablaProdcutos", EsquemaProductos) 
+export const TablaProdctos = new model("TablaProdctos", EsquemaProductos) 
